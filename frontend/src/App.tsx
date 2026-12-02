@@ -97,8 +97,7 @@ export default function App() {
         <MapContainer center={[51.5074, -0.1278]} zoom={12} style={{ height: '100%', width: '100%' }}>
           <TileLayer
   attribution="&copy; CartoDB"
-  url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-/>
+url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"/>
           {vehicles.map((v) => (
             <Marker key={v.id} position={[v.lat, v.lon]}>
               <Popup>
